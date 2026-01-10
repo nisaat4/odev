@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Özgeçmiş | Nisa Taşkın</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fff0f5;
+            color: #5c3d46;
+            font-family: 'Poppins', sans-serif;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .sticker {
+            position: fixed;
+            z-index: -1;
+            user-select: none;
+            pointer-events: none;
+            animation: yuzme 10s ease-in-out infinite alternate;
+            opacity: 0.9;
+        }
+
+        @keyframes yuzme {
+            0% { transform: translateY(0px) rotate(-5deg); }
+            100% { transform: translateY(-30px) rotate(5deg); }
+        }
+
+        .s1 { top: 10%; left: 2%; width: 120px; animation-duration: 8s; }
+        .s2 { top: 15%; right: 2%; width: 100px; animation-duration: 10s; }
+        .s3 { bottom: 10%; left: 3%; width: 110px; animation-duration: 12s; }
+        .s4 { bottom: 15%; right: 3%; width: 90px; animation-duration: 9s; }
+        
+        .c1 { top: 35%; left: 1%; width: 85px; animation-duration: 7s; }
+        .c6 { top: 45%; right: 2%; width: 90px; animation-duration: 9.5s; }
+
+        .ana-kapsayici {
+            max-width: 850px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 20px;
+            border: 3px solid #ffadd2;
+            box-shadow: 0 5px 15px rgb(56, 3, 19);
+            position: relative;
+            z-index: 1;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px dashed #ffadd2;
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+        }
+
+        .profil-foto {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 2px solid #ff6699;
+            object-fit: cover;
+            margin-right: 30px;
+            box-shadow: 0 5px 15px rgb(56, 3, 19);
+            transition: transform 0.3s ease;
+        }
+
+        .profil-foto:hover {
+            transform: translate(3px, 1.5px);
+        }
+
+        .isim-alani h1 {
+            font-size: 37px;
+            color: #d63384;
+            margin-bottom: 5px;
+        }
+
+        .iletisim-bilgileri {
+            font-size: 14px;
+            color: #d63384;
+            line-height: 1.6;
+        }
+
+        h2 {
+            color: #c2185b;
+            font-size: 20px;
+            margin: 0 0 15px 0;
+            padding-bottom: 5px;
+            border-bottom: 2px dashed #ffadd2;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::before {
+            content: "✦";
+            margin-right: 12px;
+            color: #ff6699;
+            font-size: 18px;
+        }
+
+        .bolum {
+            margin-bottom: 25px;
+            background-color: #fff5f8;
+            border: 2px solid #ffadd2;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(214, 51, 132, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .bolum:hover {
+            transform: translate(3px, 1.5px);
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 5px;
+        }
+
+        ul li {
+            margin-bottom: 4px;
+            display: flex;
+            align-items: center;
+        }
+
+        ul li::before {
+            content: '• ';
+            color: #d63384;
+            font-weight: bold;
+            font-size: 20px;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<img src="source.gif" class="sticker s1" alt="Sticker">
+<img src="source.gif" class="sticker s2" alt="Sticker">
+<img src="source.gif" class="sticker s3" alt="Sticker">
+<img src="source.gif" class="sticker s4" alt="Sticker">
+
+<img src="cinnamoroll-cute.gif" class="sticker c1" alt="Cinnamoroll">
+<img src="cinnamoroll-cute.gif" class="sticker c6" alt="Cinnamoroll">
+
+<div class="ana-kapsayici">
+    <header>
+        <img src="foto.jpg" alt="Profil Fotoğrafı" class="profil-foto">
+        <div class="isim-alani">
+            <h1>Nisa Taşkın</h1>
+            <div class="iletisim-bilgileri">
+                 nisataskin4444@gmail.com <br>
+                 +90 555 067 99 24 <br>
+                 İstanbul / Türkiye
+            </div>
+        </div>
+    </header>
+
+    <div class="bolum">
+        <h2>Hakkımda</h2>
+        <p>Kod yazmayı, bilgisayarda vakit geçirmeyi, yeni şeyler öğrenmeyi seviyorum. Bu yüzden bilgisayar programcılığı bölümünü tercih ettim. Bu yolda kendimi geliştirmeyi hedefliyorum.</p>
+    </div>
+
+    <div class="bolum">
+        <h2>Kişisel Bilgiler</h2>
+        <ul>
+            <li><strong>Doğum Tarihi:</strong> 04/04/2005</li>
+            <li><strong>Doğum Yeri:</strong> Maltepe / İstanbul</li>
+            <li><strong>Yabancı Dil:</strong> İngilizce</li>
+        </ul>
+    </div>
+
+    <div class="bolum">
+        <h2>Eğitim Bilgileri</h2>
+        <p><strong>Açık Öğretim Lisesi</strong> (2022)</p>
+        <p style="margin-top: 10px;"><strong>Ondokuz Mayıs Üniversitesi-Bilgisayar Programcılığı</strong> (2025 - Devam Ediyor)</p>
+    </div>
+
+    <div class="bolum">
+        <h2>Yeteneklerim</h2>
+        <ul>
+            <li>Web Tasarım Temelleri</li>
+            <li>Canva ile Tasarım</li>
+        </ul>
+    </div>
+
+    <div class="bolum">
+        <h2>İlgi Alanlarım</h2>
+        <ul>
+            <li>Animasyon Tasarımı</li>
+            <li>Grafik Tasarımı</li>
+            <li>Mobil Uygulamalar</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>

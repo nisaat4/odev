@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Özgeçmiş Ödevi</title>
+    <style>
+        body { 
+            background-color: #fff0f5; 
+            color: #ad0d40; 
+            font-family: sans-serif; 
+            display: flex; 
+            justify-content: center; 
+            padding: 20px; 
+            overflow-x: hidden;
+        }
+
+        .sticker {
+            position: fixed;
+            z-index: -1;
+            user-select: none;
+            pointer-events: none;
+            animation: yuzme 10s ease-in-out infinite alternate;
+            opacity: 0.9;
+        }
+
+        @keyframes yuzme {
+            0% { transform: translateY(0px) rotate(-5deg); }
+            100% { transform: translateY(-30px) rotate(5deg); }
+        }
+
+        .s1 { top: 10%; left: 2%; width: 120px; animation-duration: 8s; }
+        .s2 { top: 15%; right: 2%; width: 100px; animation-duration: 10s; }
+        .s3 { bottom: 10%; left: 3%; width: 110px; animation-duration: 12s; }
+        .s4 { bottom: 15%; right: 3%; width: 90px; animation-duration: 9s; }
+        
+        .c1 { top: 35%; left: 1%; width: 85px; animation-duration: 7s; }
+        .c6 { top: 45%; right: 2%; width: 90px; animation-duration: 9.5s; }
+
+        .ana-kutu { 
+            width: 1000px; 
+            background-color: #ffffff; 
+            border: 2px solid #ffcce0; 
+            padding: 15px; 
+            box-shadow: 0 5px 15px rgb(56, 3, 19);
+            position: relative;
+            z-index: 1;
+        }
+
+        header { 
+            display: flex; 
+            align-items: center; 
+            border-bottom: 2px dashed #ffcce0; 
+            padding-bottom: 10px; 
+            margin-bottom: 15px; 
+        }
+
+        .foto-cerceve { 
+            width: 130px; 
+            height: 110px; 
+            border: 2px solid #ff6699; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            overflow: hidden; 
+            box-shadow: 0 3px 15px rgb(56, 3, 19);
+            transition: transform 0.3s ease;
+        }
+
+        .foto-cerceve:hover {
+            transform: translate(3px, 1.5px);
+        }
+
+        .foto-cerceve img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+        }
+
+        .baslik-merkez { 
+            flex-grow: 1; 
+            text-align: center; 
+        }
+
+        .baslik-merkez h1 { 
+            margin: 0; 
+            font-size: 24px; 
+            text-transform: uppercase; 
+            color: #ff6699; 
+        }
+
+        nav { 
+            border: 2px solid #ffcce0; 
+            border-radius: 8px;
+            padding: 15px; 
+            display: flex; 
+            justify-content: space-around; 
+            margin-bottom: 15px; 
+            background-color: #fff5f8;
+            box-shadow: 0 2px 5px rgb(56, 3, 19);
+            transition: transform 0.3s ease;
+        }
+
+        nav:hover {
+            transform: translate(3px, 1.5px);
+        }
+
+        .icerik-alani { 
+            display: flex; 
+            gap: 10px; 
+            margin-bottom: 15px;
+        }
+
+        .kutu {
+            border: 2px solid #ffcce0;
+            border-radius: 8px;
+            padding: 15px;
+            background-color: #fff5f8;
+        }
+
+        .sol-bilgi-kutusu { 
+            flex: 1; 
+            box-shadow: 0 2px 5px rgb(56, 3, 19);
+            transition: transform 0.3s ease;
+        }
+
+        .sol-bilgi-kutusu:hover {
+            transform: translate(3px, 1.5px);
+        }
+
+        .orta-tablo-kutusu { 
+            flex: 2; 
+            box-shadow: 0 2px 5px rgb(56, 3, 19);
+            transition: transform 0.3s ease;
+        }
+
+        .orta-tablo-kutusu:hover {
+            transform: translate(3px, 1.5px);
+        }
+
+        .sag-ek-kutu { 
+            flex: 1;
+            box-shadow: 0 2px 5px rgb(56, 3, 19);
+            transition: transform 0.3s ease;
+        }
+
+        .sag-ek-kutu:hover {
+            transform: translate(3px, 1.5px);
+        }
+
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-top: 10px; 
+        }
+
+        table, th, td { 
+            border: 2px solid #ffcce0; 
+        }
+
+        th { 
+            padding: 8px; 
+            background-color: #ffffff; 
+            color: #ff6699; 
+        }
+
+        td { 
+            padding: 8px; 
+            background-color: #fff0f5; 
+            text-align: center;
+        }
+
+        footer { 
+            border: 1px solid #ffcce0; 
+            padding: 10px; 
+            text-align: center; 
+            background-color: #fff5f8; 
+            font-size: 14px; 
+        }
+    </style>
+</head>
+<body>
+
+<img src="source.gif" class="sticker s1" alt="Sticker">
+<img src="source.gif" class="sticker s2" alt="Sticker">
+<img src="source.gif" class="sticker s3" alt="Sticker">
+<img src="source.gif" class="sticker s4" alt="Sticker">
+
+<img src="cinnamoroll-cute.gif" class="sticker c1" alt="Cinnamoroll">
+<img src="cinnamoroll-cute.gif" class="sticker c6" alt="Cinnamoroll">
+
+<div class="ana-kutu">
+    <header>
+        <div class="foto-cerceve"><img src="foto.jpg" alt="Profil"></div>
+        <div class="baslik-merkez">
+            <h1>BENİM SAYFAM</h1>
+        </div>
+    </header>
+
+    <nav>
+        <a href="özgeçmiş.html" target="_blank">Özgeçmişim</a>
+        <a href="https://www.omu.edu.tr" target="_blank">O.M.Ü.</a>
+        <a href="https://baframyo.omu.edu.tr" target="_blank">B.M.Y.O.</a>
+        <a href="https://www.google.com" target="_blank">Google</a>
+    </nav>
+
+    <div class="icerik-alani">
+        <div class="kutu sol-bilgi-kutusu">
+            <p><strong>• Ad Soyad:</strong> Nisa Taşkın</p>
+            <p><strong>• No:</strong> 25490070</p>
+            <p><strong>• Email:</strong> 25490070@stu.omu.edu.tr</p>
+            <br>
+            <p><strong>İçerik:</strong>Özgeçmiş sayfam, üniversitemin resmi sitesi, fakültemin resmi sitesi ve Google'a erişim. Aldığım dersler ve sınav notlarımı içeriyor.</p>
+        </div>
+
+        <div class="kutu orta-tablo-kutusu">
+            <p><strong>Aldığım Dersler ve Sınav Notları:</strong></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ders Adı</th>
+                        <th>Vize</th>
+                        <th>Final</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Web Tasarım Temelleri</td><td>55</td><td>-</td></tr>
+                    <tr><td>Matematik</td><td>45</td><td>-</td></tr>
+                    <tr><td>Programlama Temelleri</td><td>72</td><td>-</td></tr>
+                    <tr><td>Ağ Temelleri</td><td>48</td><td>-</td></tr>
+                    <tr><td>Ofis Yazılımları</td><td>48</td><td>-</td></tr>
+                    <tr><td>Yazılım Kurulumu Ve Yönetimi</td><td>78</td><td>-</td></tr>
+                    <tr><td>Atatürk İlkeleri Ve İnkılap Tarihi I</td><td>100</td><td>-</td></tr>
+                    <tr><td>İngilizce I</td><td>100</td><td>-</td></tr>
+                    <tr><td>Türk Dili I</td><td>90</td><td>-</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="kutu sag-ek-kutu">
+            <p><strong>Not:</strong></p>
+            <p>Bu web sitesi Web Tasarım Temelleri dersinin final ödevi için HTML ve CSS kullanılarak oluşturulmuştur.</p>
+        </div>
+    </div>
+
+    <footer>Web Tasarım Temelleri Dersi Ödevi / Bafra / 03.01.2026</footer>
+</div>
+
+</body>
+</html>
